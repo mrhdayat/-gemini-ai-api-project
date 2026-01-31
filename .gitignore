@@ -1,0 +1,17 @@
+# Dependency folders
+node_modules/
+
+# Environment variables (Berisi API_KEY rahasia kamu)
+.env
+
+# Temporary upload folder (Jika kamu menggunakan disk storage)
+uploads/
+
+# Debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS metadata
+.DS_Store
+Thumbs.db
